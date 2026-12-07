@@ -1,7 +1,16 @@
+/**
+ * A rectangle with a width and a height that can be resized and compared by area.
+ */
 public class Rectangle {
     private double width;
     private double height;
 
+    /**
+     * Creates a rectangle with the given width and height.
+     *
+     * @param width the width of the rectangle
+     * @param height the height of the rectangle
+     */
     public Rectangle(double w,double h){
         this.width=w;
         this.height=h;
@@ -20,10 +29,14 @@ public class Rectangle {
       height = height * factor;
     }
 
+    /**
+     * Returns whether this rectangle has a larger area than another rectangle.
+     *
+     * @param other the rectangle to compare against
+     * @return true if this rectangle's area is strictly greater than other's area
+     */
+
     public boolean isLargerThan(Rectangle other){
-        if(area() > other.area())
-            return true;
-        else
-            return false;
+        return area() > other.area();
     }
 }
